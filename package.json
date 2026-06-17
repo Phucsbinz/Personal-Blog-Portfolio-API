@@ -1,0 +1,24 @@
+{
+  "name": "c03-personal-blog-portfolio",
+  "version": "1.0.0",
+  "description": "RESTful API for Personal Blog & Portfolio website",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "seed": "node src/database/seed.js"
+  },
+  "keywords": ["blog", "portfolio", "restful-api", "nodejs", "mysql"],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "morgan": "^1.11.0",
+    "mysql2": "^3.22.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
